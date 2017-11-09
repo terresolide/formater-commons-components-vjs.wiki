@@ -1,13 +1,13 @@
-# example
+## example
 ```
 <formater-select  name="index" options="['un', 'deux', 'trois']"  ></formater-select>
 ```
 
-# props
-## :name
+## props
+### :name
 
 >   name, class
 
-## :options
+### :options
 > array of select options
 
