@@ -1,6 +1,6 @@
 ## example
 ```
-<formater-select  name="index" options="['un', 'deux', 'trois']"  ></formater-select>
+<formater-select  name="index" width="200px" options="['un', 'deux', 'trois']"  ></formater-select>
 ```
 
 ## props
