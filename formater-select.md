@@ -9,5 +9,21 @@
 >   name, class
 
 ### :options
-> array of select options
+> * array of select options  
+> * **required**  
+> * Use simple quote in array
 
+### :width
+> default: auto
+
+### :color
+> background color
+
+## Events
+### @input
+> when value change
+
+## listen to events
+### aerisTheme 
+### aerisResetEvent
+### aerisSearchEvent
