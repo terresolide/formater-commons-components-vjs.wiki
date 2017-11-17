@@ -1,3 +1,5 @@
+# formater-select
+
 ## example
 ```
 <formater-select  name="index" width="200px" options="['un', 'deux', 'trois']"  ></formater-select>
