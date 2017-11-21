@@ -15,6 +15,10 @@
 > * **required**  
 > * Use simple quote in array
 
+### :associative
+> * true if options is an associative array
+> * default false
+
 ### :width
 > default: auto
 
