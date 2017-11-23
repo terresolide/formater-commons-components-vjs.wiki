@@ -11,19 +11,28 @@
 >   name, class
 
 ### :options
-> * array of select options  
+> * string represented array of select options  ex: ['un', 'deux', 'trois'] or { "en": "welcome", "fr": "bienvenue"}
 > * **required**  
 > * Use simple quote in array
 
 ### :associative
-> * true if options is an associative array
+> * true if options is an associative array and key is used for option value
 > * default false
+
+### :multiple
+> * default false
+
+### :size
+> * height for multiple select 
+> * default : number of options
 
 ### :width
 > default: auto
 
 ### :color
 > background color
+> default rgba(172, 220, 238, 0.3) or if used aeris-theme, highlight primary color 
+
 
 ## Events
 ### @input
