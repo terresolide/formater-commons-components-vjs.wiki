@@ -43,3 +43,4 @@
 ### aerisTheme 
 ### aerisResetEvent
 ### aerisSearchEvent
+### selectMarkerEvent
