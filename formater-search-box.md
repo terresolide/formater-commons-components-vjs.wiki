@@ -24,7 +24,7 @@
 > * font-awesome class, icon before title to click
 > * default: 'fa fa-chevron-down'
 
-## Events
+## Emit
 ### aerisThemeRequest
 
 ## Listen to
