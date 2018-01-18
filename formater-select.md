@@ -40,7 +40,11 @@
 > when value change
 
 ## Listen to events
-### aerisTheme      => Then change color
-### aerisResetEvent => Then reset to default value 
-### aerisSearchEvent => Then add to event detail a field name: selected values
-### selectMarkerEvent => If event.detail.component have same name than it, select the value event.detail.value 
+### aerisTheme      
+> Then change color
+### aerisResetEvent 
+> Then reset to default value 
+### aerisSearchEvent 
+> Then add to event detail a field name: selected values
+### selectMarkerEvent 
+> If event.detail.component have same name than it, select the value event.detail.value 
