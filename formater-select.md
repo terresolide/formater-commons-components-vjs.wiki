@@ -35,12 +35,12 @@
 > default rgba(172, 220, 238, 0.3) or if used aeris-theme, highlight primary color 
 
 
-## Events
+## Emit events
 ### @input
 > when value change
 
-## listen to events
-### aerisTheme 
-### aerisResetEvent
-### aerisSearchEvent
-### selectMarkerEvent
+## Listen to events
+### aerisTheme      => Then change color
+### aerisResetEvent => Then reset to default value 
+### aerisSearchEvent => Then add to event detail a field name: selected values
+### selectMarkerEvent => If event.detail.component have same name than it, select the value event.detail.value 
