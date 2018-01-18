@@ -11,8 +11,8 @@
 >   name, class
 
 ### :options
-> * string represented array of select options  ex: ['un', 'deux', 'trois'] or    
-> { "en": "welcome", "fr": "bienvenue"}
+> * string represented array of select options  ex: "un,deux,trois" or "['un', 'deux', 'trois']" or    
+> "{ 'en': 'welcome', 'fr': 'bienvenue'}" for associative array
 > * **required**  
 > * Use simple quote in array
 
