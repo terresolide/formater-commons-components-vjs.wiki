@@ -17,7 +17,7 @@
 > * Use simple quote in array
 
 ### :type
-> * associative or simple (if associative  option is like <option value="en">welcome</option>, else <option value="welcome">welcome</option>)
+> * associative or simple (if associative  option is like `<option value="en">welcome</option>`, else `<option value="welcome">welcome</option>`)
 > * default simple
 
 ### :multiple
