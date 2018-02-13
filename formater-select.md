@@ -16,9 +16,9 @@
 > * **required**  
 > * Use simple quote in array
 
-### :associative
-> * true if options is an associative array and key is used for option value
-> * default false
+### :type
+> * associative or simple (if associative  option is like <option value="en">welcome</option>, else <option value="welcome">welcome</option>)
+> * default simple
 
 ### :multiple
 > * default false
