@@ -8,8 +8,8 @@
 ## props
 ### :msg
 
->  *  String, Array stringified of messages (text can contains html entities but not quot)
->  * Default: `''`     _ (if empty the box is not visible)_
+>  *  String, Array stringified of messages _(text can contains html entities but not quot)_
+>  * Default: `''`     _(if empty the box is not visible)_
 
 ### :playing
 > * Boolean  indicate if waiting
