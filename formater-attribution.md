@@ -7,7 +7,7 @@ Display an attribution sentence like _Component developed by ForM@Ter_ with link
 ```
 
 ## warning
-Parent node must be have css position:relative
+Parent node must be have the property css `position` to `relative` so the sentence is well positioned
 
 ## props
 ### :name
