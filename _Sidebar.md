@@ -1,6 +1,8 @@
 ## Components
 ### [formater-attribution](https://github.com/terresolide/formater-commons-components-vjs/wiki/formater-attribution)
 
+### [formater-layout](https://github.com/terresolide/formater-commons-components-vjs/wiki/formater-layout)
+
 ### [formater-search-box](https://github.com/terresolide/formater-commons-components-vjs/wiki/formater-search-box)
 
 ### [formater-select](https://github.com/terresolide/formater-commons-components-vjs/wiki/formater-select)
