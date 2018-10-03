@@ -15,6 +15,7 @@ If `lang='MAIN'` search the browser language preference
 
 ## Emit events
 ### languageChange
-
+> Trigger when user switch language with event.detail= selected language (ie `'fr'` or `'en'`)
 ## Listen to events
 ### languageRequest     
+> Then trigger languageChange event with current language
