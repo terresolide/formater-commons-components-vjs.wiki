@@ -1,9 +1,13 @@
 # formater-attribution
 Display an attribution sentence like _Component developed by ForM@Ter_ with link to component repository and ForM@Ter portal
+
 ## example
 ```
 <formater-attribution  lang="en" name="My component" url="https://github.com/terresolide/formater-commons-components-vjs"  position="BL"></formater-attribution>
 ```
+
+## warning
+Parent node must be have css position:relative
 
 ## props
 ### :name
