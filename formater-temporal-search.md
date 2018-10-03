@@ -2,7 +2,7 @@
 
 ## example
 ```
-<formater-temporal-search  name="index" width="200px" options="['un', 'deux', 'trois']"  ></formater-temporal-search>
+<formater-temporal-search  lang="en" daymin="1900-01-01" daymax="2018-12-31"  ></formater-temporal-search>
 ```
 
 ## props
