@@ -1,0 +1,22 @@
+# formater-alert-message
+
+## example
+```
+<formater-alert-message  msg="['Hello Guy','How are your?']" playing="true"></formater-alert-message>
+```
+
+## props
+### :msg
+
+>  *  String, Array stringified of messages (text can contains html entities but not quot)
+>  * Default: `''`     _ (if empty the box is not visible)_
+
+### :playing
+> * Boolean  indicate if waiting
+> * Default: `false`
+
+## Emit events
+NO
+
+## Listen to events
+NO
