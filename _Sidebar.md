@@ -1,4 +1,6 @@
 ## Components
+### [dragdrop-file](https://github.com/terresolide/formater-commons-components-vjs/wiki/dragdrop-file)
+
 ### [formater-alert-message](https://github.com/terresolide/formater-commons-components-vjs/wiki/formater-alert-message)
 
 ### [formater-attribution](https://github.com/terresolide/formater-commons-components-vjs/wiki/formater-attribution)
