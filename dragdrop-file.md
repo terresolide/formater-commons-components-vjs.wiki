@@ -35,10 +35,10 @@ An area where drag and drop client file to replace input type file.
 
 ## Emit Events
 ### @receiveFile
-> Width event.detail is the file 
+> Where event.detail contains the file 
 
 ### @removeFile
-> Width event.detail is the filename
+> Where event.detail contains the filename
 
 ## Listen to Events
 ### aerisTheme
