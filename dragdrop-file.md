@@ -1,7 +1,8 @@
 # dragdrop-file component
 An area where drag and drop client file to replace input type file.
 @in progress
-
+![dragdrop-file component](https://raw.githubusercontent.com/terresolide/formater-commons-components-vjs/master/screenshot/dragdrop-file-empty.png)
+![dragdrop-file component](https://raw.githubusercontent.com/terresolide/formater-commons-components-vjs/master/screenshot/dragdrop-file.png)
 ## example
 ```
 <dragdrop-file  max-files="3" ext="pdf" lang="en" color="#990000"></dragdrop-file>
