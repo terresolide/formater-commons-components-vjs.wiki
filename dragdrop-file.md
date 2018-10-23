@@ -4,7 +4,7 @@ An area where drag and drop client file to replace input type file.
 
 ## example
 ```
-<dragdrop-file  name="index" width="200px" options="['un', 'deux', 'trois']"  ></dragdrop-file>
+<dragdrop-file  max-files="3" ext="pdf" lang="en"></dragdrop-file>
 ```
 
 ## props
