@@ -21,7 +21,7 @@ An area where drag and drop client file to replace input type file.
 ### :color
 > hexadecimal button color, background is filled with highlight color (80%)
 * String
-* Default: '#eaf4f4'
+* Default: '#54a1a1'
 
 ### :width
 > component width in pixels, else use parent width
