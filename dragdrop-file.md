@@ -20,7 +20,7 @@ An area where drag and drop client file to replace input type file.
 * Default 'png,jpeg,jpg,gif'
 
 ### :color
-> hexadecimal button color, background is filled with highlight color (80%)
+> hexadecimal color of the buttons, background of the component is filled with this highlighted color (80%)
 * String
 * Default: '#54a1a1'
 
