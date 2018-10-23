@@ -4,7 +4,7 @@ An area where drag and drop client file to replace input type file.
 
 ## example
 ```
-<dragdrop-file  max-files="3" ext="pdf" lang="en"></dragdrop-file>
+<dragdrop-file  max-files="3" ext="pdf" lang="en" color="#990000"></dragdrop-file>
 ```
 
 ## props
@@ -17,6 +17,11 @@ An area where drag and drop client file to replace input type file.
 > list of accepted extensions separate by coma
 * String 
 * Default 'png,jpeg,jpg,gif'
+
+### :color
+> hexadecimal button color, background is filled with highlight color (80%)
+* String
+* Default: '#eaf4f4'
 
 ### :width
 > component width in pixels, else use parent width
