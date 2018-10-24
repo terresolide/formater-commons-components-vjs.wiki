@@ -1,7 +1,7 @@
 # language-switcher
 
 ## example
-```
+```html
 <language-switcher  lang="fr" ></formater-temporal-search>
 ```
 
