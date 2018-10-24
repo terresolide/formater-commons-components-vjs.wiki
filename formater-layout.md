@@ -1,7 +1,7 @@
 # formater-layout
 Define page style and change color with aeris-theme
 ## example
-```
+```html
 <formater-layout>
   <header>My Header</header>
   <aside>My menu</aside>
