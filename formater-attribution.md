@@ -2,7 +2,7 @@
 Display an attribution sentence like _Component developed by ForM@Ter_ with link to component repository and ForM@Ter portal
 
 ## example
-```
+```html
 <formater-attribution  lang="en" name="My component" url="https://github.com/terresolide/formater-commons-components-vjs"  position="BL"></formater-attribution>
 ```
 
