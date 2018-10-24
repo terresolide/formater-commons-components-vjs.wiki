@@ -1,7 +1,7 @@
 # formater-temporal-search
 
 ## example
-```
+```html
 <formater-temporal-search  lang="en" daymin="1900-01-01" daymax="2018-12-31"  ></formater-temporal-search>
 ```
 
