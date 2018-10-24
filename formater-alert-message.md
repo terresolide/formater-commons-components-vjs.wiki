@@ -1,7 +1,7 @@
 # formater-alert-message
 
 ## example
-```
+```html
 <formater-alert-message  msg="['Hello Guy','How are your?']" playing="true"></formater-alert-message>
 ```
 
