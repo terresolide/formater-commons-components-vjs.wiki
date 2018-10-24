@@ -36,10 +36,10 @@ An area where drag and drop client file to replace input type file.
 
 ## Emit Events
 ### @receiveFile
-> Where event.detail contains the file 
+> Where `event.detail = {index: index, file: file}` with file is an instance of File
 
 ### @removeFile
-> Where event.detail contains the filename
+> Where `event.detail = {index: index, filename: filename}`
 
 ## Listen to Events
 ### aerisTheme
