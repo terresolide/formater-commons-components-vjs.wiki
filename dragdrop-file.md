@@ -35,11 +35,15 @@ An area where drag and drop client file to replace input type file.
 * Default: `null`
 
 ## Emit Events
-### @receiveFile
-> Where `event.detail = {index: index, file: file}` with file is an instance of File
-
-### @removeFile
-> Where `event.detail = {index: index, filename: filename}`
+### @change
+```js
+  event = {
+     type: 'add', // or 'remove'
+     index: index, 
+     file: file, // when add, its an instance of File
+     filename: filename
+  }
+```
 
 ## Listen to Events
 ### aerisTheme
