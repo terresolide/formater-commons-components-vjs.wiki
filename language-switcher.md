@@ -15,14 +15,14 @@ If `lang='MAIN'` search the browser language preference
 
 ## Emit events
 ### languageChange 
-> Where target = document
-> Trigger when user switch language 
-> event.detail= selected language (ie `'fr'` or `'en'`)
+> * Where target = document
+> * Trigger when user switch language 
+> * event.detail= selected language (ie `'fr'` or `'en'`)
 
 ### change 
-> where target = self
-> Trigger when user switch language 
-> event= selected language (ie `'fr'` or `'en'`)
+> * where target = self
+> * Trigger when user switch language 
+> * event= selected language (ie `'fr'` or `'en'`)
 
 ## Listen to events
 ### languageRequest     
