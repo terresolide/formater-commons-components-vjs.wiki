@@ -40,7 +40,7 @@ An area where drag and drop client file to replace input type file.
   event = {
      type: 'add', // or 'remove'
      index: index, 
-     file: file, // when add, its an instance of File
+     file: file, // when add, it is an instance of File
      filename: filename
   }
 ```
