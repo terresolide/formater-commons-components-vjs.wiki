@@ -6,7 +6,7 @@ An area where drag and drop client file to replace input type file.
 ## example
 ```html
 <template>
-   <dragdrop-file  max-files="3" ext="jpg" lang="en" color="#990000" @change="changeFiles"></dragdrop-file>
+   <dragdrop-file  max-files="3" ext="jpg"  @change="changeFiles" lang="en" color="#990000"></dragdrop-file>
 </template>
 <script>
 export default {
