@@ -28,7 +28,7 @@ export default {
 	img.setAttribute('width',250)
 	document.body.appendChild(img)
 	reader.addEventListener("load", function () {
-	       img.src = reader.result
+	  img.src = reader.result
 	}, false)
 	reader.readAsDataURL(event.file)
       }
