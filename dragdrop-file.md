@@ -5,7 +5,37 @@ An area where drag and drop client file to replace input type file.
 ![dragdrop-file component](https://raw.githubusercontent.com/terresolide/formater-commons-components-vjs/master/screenshot/dragdrop-file.png)
 ## example
 ```html
-<dragdrop-file  max-files="3" ext="pdf" lang="en" color="#990000"></dragdrop-file>
+<template>
+   <dragdrop-file  max-files="3" ext="jpg" lang="en" color="#990000" @change="changeFiles"></dragdrop-file>
+</template>
+<script>
+export default {
+   methods: {
+     changeFiles (event) {
+       switch(event.type) {
+         case 'add':
+          this.receiveFile(event)
+          break;
+         case 'remove':
+          this.removeFile(event);
+          break;
+        } 
+      },
+      receiveFile (event) {
+        // display image 
+        var reader  = new FileReader()
+	var img = document.createElement('img')
+	img.setAttribute('width',250)
+	document.body.appendChild(img)
+	reader.addEventListener("load", function () {
+	       img.src = reader.result
+	}, false)
+	reader.readAsDataURL(event.file)
+      }
+    }
+  //...
+}
+</script>
 ```
 
 ## props
