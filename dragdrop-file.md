@@ -68,9 +68,9 @@ export default {
 ### @change
 ```js
   event = {
-     type: 'add', // or 'remove'
-     index: index, 
-     file: file, // when add, it is an instance of File
+     type: 'add',   // or 'remove'
+     index: index,  // index to identify the file when add and remove
+     file: file,    // when add, it is an instance of File
      filename: filename
   }
 ```
