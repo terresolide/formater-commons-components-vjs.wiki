@@ -9,7 +9,11 @@ An area where drag and drop client file to replace input type file.
    <dragdrop-file  max-files="3" ext="jpg"  @change="changeFiles" lang="en" color="#990000"></dragdrop-file>
 </template>
 <script>
+import  {DragdropFile} from 'formater-commons-components-vjs'
 export default {
+   components: {
+     DragdropFile
+   },
    methods: {
      changeFiles (event) {
        switch(event.type) {
