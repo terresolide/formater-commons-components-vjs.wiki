@@ -1,0 +1,1 @@
+Component developped by [ForM@Ter](https://en.poleterresolide.fr)
