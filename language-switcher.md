@@ -1,4 +1,5 @@
 # language-switcher
+@todo rename formater-language-switcher
 
 ## example
 ```html
