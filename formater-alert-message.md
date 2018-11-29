@@ -1,8 +1,9 @@
 # formater-alert-message
+A component to display message with background black transparent.
 ![formater-alert-message screenshot](https://raw.githubusercontent.com/terresolide/formater-commons-components-vjs/master/screenshot/formater-alert-message.png)
 ## example
 ```html
-<formater-alert-message  msg="['Hello Guy','How are your?']" playing="true"></formater-alert-message>
+<formater-alert-message  :msg="['Hello Guy','How are your?']" playing="true"></formater-alert-message>
 ```
 
 ## props
