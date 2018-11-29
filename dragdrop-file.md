@@ -1,5 +1,5 @@
 # dragdrop-file component 
-@todo rename formater-dragdrop-file
+@todo rename formater-dragdrop-file  
 An area where drag and drop client file to replace input type file.
 @in progress
 ![dragdrop-file component](https://raw.githubusercontent.com/terresolide/formater-commons-components-vjs/master/screenshot/dragdrop-file-empty.png)
