@@ -23,6 +23,9 @@
 ### :multiple
 > * default `false`
 
+### :required
+> * default `false`
+
 ### :size
 > * height for multiple select 
 > * default : number of options
